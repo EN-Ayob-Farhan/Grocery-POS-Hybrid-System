@@ -1,0 +1,14 @@
+bin/
+obj/
+Publish/
+Output/
+*.user
+*.suo
+*.cache
+.vs/
+.vscode/
+*.db
+*.xml
+!*.csproj
+*.exe
+*.iss
